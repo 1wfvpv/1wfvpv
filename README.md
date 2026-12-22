@@ -8,5 +8,4 @@
 <p align=center> i do apologize if I seem mean at first. I promise I am Nice Shy and Sweet... I just tend to have a slight short temper and I don't appreciate being provoked or anything.  </p>
 <p align=center> semi-active </p>
 
-<p align=center> ![](https://komarev.com/ghpvc/?username=1wfvpv&color=blue) </p>
 </p>
