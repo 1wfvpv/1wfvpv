@@ -1,5 +1,5 @@
 
-<p align=center> choko/marie </p>
+<p align=center> my name zuri </p>
 <p align=center> c+h allowed and freely - always seen at docks; fashion roulettes+rps i mostly make roblox skins cause i have nothing to do in my life</p>
 <p align=center> avid roblox player since 10.28.2016 . its a ongoing fixation and im severely autistic about it </p>
 <p align=center> selective+nonsharing 007n7 riako </p>
